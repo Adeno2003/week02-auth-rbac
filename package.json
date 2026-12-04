@@ -1,0 +1,1 @@
+{"name":"week02-auth-rbac","version":"1.0.0","private":true,"type":"module","engines":{"node":">=24.7"},"scripts":{"start":"node --env-file-if-exists=.env server.mjs","test":"node --test","inspect":"node --env-file-if-exists=.env inspect.mjs"}}
